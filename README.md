@@ -68,11 +68,13 @@
 
 - [设计说明 v0.1](docs/00-设计说明.md)
 - [W0 笔记草稿（待修改后发布）](docs/notes/W0-最小PCG链路-笔记草稿.md)
+- [Electric Dreams 定向拆解清单（只挑要看的）](docs/notes/ElectricDreams-定向拆解清单.md)
 
 ## 参考
 
 - Epic Games — Procedural Content Generation Framework 文档：<https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-framework-in-unreal-engine>
-- Epic Games — Electric Dreams Environment 示例：<https://www.unrealengine.com/zh-CN/electric-dreams-environment>
+- Epic Games — Electric Dreams Environment 示例：<https://www.unrealengine.com/zh-CN/electric-dreams-environment>（官方等级说明 / 系统需求：[docs](https://dev.epicgames.com/documentation/en-us/unreal-engine/electric-dreams-environment-in-unreal-engine)）
+- Epic Games — Procedural Content Generation in Electric Dreams（工具与自定义节点）：<https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-in-electric-dreams>
 - 当前场景树木资产来源：[待补：来自哪个初始关卡或资产包]（小方块是「变换点」的调试点预览，不是资产）
 
 ## 更新日志
