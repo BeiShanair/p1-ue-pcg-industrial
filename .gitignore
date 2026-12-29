@@ -1,0 +1,41 @@
+# —— 这个仓库只收轻量文件（文档 / 截图 / 脚本 / 导出数据）——
+# 不跟踪 UE 工程本体与大文件；完整工程请本地备份或以后用 Release / Git LFS。
+
+# Unreal Engine 工程产物
+Binaries/
+Build/
+Content/
+DerivedDataCache/
+Intermediate/
+Saved/
+Plugins/*/Intermediate/
+Plugins/*/Binaries/
+*.uasset
+*.umap
+*.upk
+*.udk
+*.pak
+*.sig
+*.log
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln
+*.suo
+*.VC.opendb
+*.VC.db
+
+# 系统与临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.zip
+*.7z
+*.rar
+
+# 编辑器
+.vscode/*
+!.vscode/settings.json
