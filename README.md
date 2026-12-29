@@ -9,11 +9,11 @@
 ## 项目状态（2026-12-29）
 
 - ✅ 环境：UE 5.9；PCG / Geometry Script 插件默认启用。
-- ✅ 最小链路已跑通：`获取地形数据 → 表面采样器 → 变换点 → 静态网格体生成器`。在 PCGVolume 内基于 Landscape 散布树木，共 152 个实例。另一张截图里散布的是小方块——若这是把 Spawner 的 Mesh 换成方块做的测试，说明生成逻辑与资产是解耦的（请按实际操作改这句）。
+- ✅ 最小链路已跑通：`获取地形数据 → 表面采样器 → 变换点 → 静态网格体生成器`。在 PCGVolume 内基于 Landscape 散布树木，共 152 个实例。在「变换点」节点按 D 可以在视口预览它输出的点（PCG 的调试预览把点显示为小方块）；连上后面的「静态网格体生成器」之后，才实例化出树模型——即「点的数据（位置 / 朝向 / 缩放）」与「生成什么资产」是两件事。
 - ⏳ Electric Dreams 示例正在后台下载（约 50GB），不阻塞当前进度。
 - ⏭ 下一步（W1）：只补「控制」相关节点——Density Filter、Self Pruning、Bound Modifier / Difference；随后做属性与随机种子（W2）。
 
-**W0 截图**：[01 森林散布](screenshots/w0/01_forest_scatter.png) · [02 方块散布](screenshots/w0/02_cube_scatter.png) · [03 PCG 图](screenshots/w0/03_pcg_graph.png)
+**W0 截图**：[01 森林散布](screenshots/w0/01_forest_scatter.png) · [02 变换点调试预览](screenshots/w0/02_transform_points_debug_preview.png) · [03 PCG 图](screenshots/w0/03_pcg_graph.png)
 
 ## 目标（v1 验收）
 
@@ -73,8 +73,9 @@
 
 - Epic Games — Procedural Content Generation Framework 文档：<https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-framework-in-unreal-engine>
 - Epic Games — Electric Dreams Environment 示例：<https://www.unrealengine.com/zh-CN/electric-dreams-environment>
-- 当前场景树木 / 方块资产来源：[待补：来自哪个初始关卡或资产包]
+- 当前场景树木资产来源：[待补：来自哪个初始关卡或资产包]（小方块是「变换点」的调试点预览，不是资产）
 
 ## 更新日志
 
 - **2026-12-29**：初始化仓库；收录 W0 三张截图；跑通最小 PCG 散布链路（152 实例）；写入设计说明 v0.1 与 W0 笔记草稿。
+- **2026-12-29**：修正 W0 截图说明——小方块是「变换点」节点按 D 的调试预览，不是替换 Spawner Mesh 的测试；截图改名为 `02_transform_points_debug_preview.png`。
